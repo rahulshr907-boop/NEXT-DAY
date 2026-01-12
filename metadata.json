@@ -1,0 +1,7 @@
+{
+  "name": "LuxeVault Jewelry Manager",
+  "description": "A premium jewelry inventory management system with real-time vault tracking, user management, and AI-powered item analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
